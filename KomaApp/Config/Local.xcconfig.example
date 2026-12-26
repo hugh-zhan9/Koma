@@ -1,0 +1,5 @@
+// Copy this file to Local.xcconfig (git-ignored) and fill in your Apple ID Team ID.
+// Then re-run `xcodegen generate` or open Koma.xcodeproj directly in Xcode / SignPulse.
+
+KOMA_BUNDLE_ID = com.yourname.koma
+KOMA_DEVELOPMENT_TEAM = YOUR_TEAM_ID

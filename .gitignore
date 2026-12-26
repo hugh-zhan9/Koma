@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Xcode & SwiftPM
+*.xcuserstate
+xcuserdata/
+**/xcuserdata/
+DerivedData/
+**/DerivedData/
+.build/
+**/.build/
+.swiftpm/
+**/.swiftpm/
+Koma.xcodeproj/
+
+# Local signing & secrets
+KomaApp/Config/Local.xcconfig
+*.mobileprovision
+
+# Build artifacts
+*.ipa
+*.dSYM.zip
+*.dSYM

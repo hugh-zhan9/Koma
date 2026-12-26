@@ -1,0 +1,8 @@
+// Default build configuration for Koma.
+// To configure your Personal Team / custom Bundle ID for device signing & SignPulse,
+// copy Local.xcconfig.example to Local.xcconfig and set KOMA_DEVELOPMENT_TEAM / KOMA_BUNDLE_ID.
+
+KOMA_BUNDLE_ID = com.koma.camera
+KOMA_DEVELOPMENT_TEAM =
+
+#include? "Local.xcconfig"
